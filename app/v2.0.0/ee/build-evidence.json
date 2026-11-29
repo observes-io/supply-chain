@@ -1,0 +1,88 @@
+{
+  "artifactSha256": {
+    "container-image.tar.gz": "8df05bc208f285daeee44bb2e082f3a86748db9c17e41157acefdb6bcb8a0bc9",
+    "function.zip": "660f24cf4eea68b9de3a81f664b4ff86b5658912ef8dbe0bf223298342231f23",
+    "migration-function.zip": "5e7fdcb6fa268cae85a4432962fea1e508823a674289a8a6c1fdf9b448b3dca1",
+    "migrator-image.tar.gz": "3caa56d986711fc0142dc2ce01ef9fae27e4c0813e01c4fa78b89a72db8b4b8a",
+    "staticwebapp/assets/SwaggerViewer-C-paGpsB.css": "ad6dc37452d8d15693856563f0f6aada246faae07527ddad383917defb695f3b",
+    "staticwebapp/assets/SwaggerViewer-DgtiOtCp.js": "8c0dcfbd3af6f2713a2421cb57c71b2cffdf23705b2a71a287029eb738783cb1",
+    "staticwebapp/assets/index-CK7lYFV1.js": "2ead76e485e6f36a75ff974e68e7213ddfd1b1b9a20ea01b1a934e4607289274",
+    "staticwebapp/assets/index-CWM0KAg5.js": "733de1b99ca6bb9bd178087ed30890c55a0a11a7ca534a8b07a052dccac027f0",
+    "staticwebapp/assets/index-evFYgoFJ.css": "8e50df202ffa433d70e6de2628ddaea99adb04841756f858b0092941ac8458d2",
+    "staticwebapp/build-info.json": "f80515dc8dc84bcf12e270569a77318f9c9b3ae879160f3360a4efa2302a318a",
+    "staticwebapp/confused.jpg": "d916548e16843dc7f40fbb789d4f4f95cf570a6b995332198acf88a6f85212f1",
+    "staticwebapp/confused.png": "add93c084bb90d3aad0d37f8913bd53bc2dc7de159771ba386bfbf54d865d7f2",
+    "staticwebapp/favicon.svg": "f91abe0ed7ae3880ec35fd88e3b7eea4d5ee3a757b25b99e18734b139df3f96e",
+    "staticwebapp/index.html": "09249c01b7d0dc09b0db3ac224d1b2c6ede5ff3118d00ac5a9ede541c9aeca5a",
+    "staticwebapp/laughinglamp.png": "0bca7b6722a306cd95ebe35d1b044a0d0c3b337352ac0f715f6dfb761f09d8d8",
+    "staticwebapp/platform-logos/atlassian-AT.svg": "0fa5ca3bf9bff83d63d20d854d246696897e7f84b6bdc842e5b763f73c79a520",
+    "staticwebapp/platform-logos/aws-AWS.svg": "0297b3dc79593706ca577201a5d82ba180750dd0c44eab4454f3d63db8538427",
+    "staticwebapp/platform-logos/azure-Az.svg": "1b95be9708fc9a80430228c9d25011517edfb34d2e34014d04aaf1255ae87efd",
+    "staticwebapp/platform-logos/azure-devops-ADO.svg": "c8aba380344ae1b0de5b593b8cb938ba5d27d500781365abdb7d631b495ba3c5",
+    "staticwebapp/platform-logos/github-GH.svg": "625f5ed09f2ac7049ee7b0f9d1b352f36479f7a16cbecf128ffb53f5fca5d5ba",
+    "staticwebapp/platform-logos/gitlab-GL.svg": "12e1903a59ac48e3b0e7a663b7bf69199c7d75cad7b78e106fa9f13dcb7b3501",
+    "staticwebapp/platform-logos/google-cloud-GCP.svg": "5d5ea70cadd6691214dd32f08d10717607983782618648d3523a499cbdf03706",
+    "staticwebapp/platform-logos/tekton-TK.svg": "1f09545ab7bb2212e26e6ed8df7ccb4712e3a260e18c959c5e04719a04b18610",
+    "staticwebapp/runtime-config.json": "c59b35ed2c99fd15d8fd3b39479248ced6aaf04a808bec28102e65e89ce5c502",
+    "staticwebapp/staticwebapp.config.json": "67554f4984a6a8660e4134db3fea27d150332a0dfca6df6824b14d59be706428"
+  },
+  "buildId": "1643",
+  "coverage": "ORT NPM/NuGet dependencies; excludes container OS packages",
+  "edition": "ee",
+  "licenseEvidence": "declared metadata",
+  "ortVersion": "96.0.0",
+  "scanCodeVersion": "32.5.0",
+  "sources": {
+    "kickdee-api": "38530f72da9ab686e58e7f209ed26b8f9ba8704f",
+    "kickdee-licence-server": "2a9903d53ce73b1312189e3896eb67612c653a27",
+    "kickdee-reactjs": "083f466964681021b22940b2b1f7ee48d01071fa",
+    "observesio-enterprise": "a922e15ac08e554376fb3a9aa723227f3af95027"
+  },
+  "tests": [
+    {
+      "executed": 779,
+      "passed": 779,
+      "suite": "Auth"
+    },
+    {
+      "executed": 1164,
+      "passed": 1164,
+      "suite": "Core"
+    },
+    {
+      "executed": 340,
+      "passed": 340,
+      "suite": "FunctionHost"
+    },
+    {
+      "executed": 534,
+      "passed": 534,
+      "suite": "Infrastructure"
+    },
+    {
+      "executed": 100,
+      "passed": 100,
+      "suite": "LicenseClient"
+    },
+    {
+      "executed": 52,
+      "passed": 52,
+      "suite": "MigrationFunction"
+    },
+    {
+      "executed": 118,
+      "passed": 118,
+      "suite": "Observesio.Enterprise.Tests"
+    },
+    {
+      "executed": 8,
+      "passed": 8,
+      "suite": "Observesio.Enterprise.WebHost.Tests"
+    },
+    {
+      "executed": 412,
+      "passed": 412,
+      "suite": "WebHost"
+    }
+  ]
+}

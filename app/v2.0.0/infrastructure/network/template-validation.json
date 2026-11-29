@@ -1,0 +1,37 @@
+{
+  "archiveFiles": {
+    "LICENSE": "120ae34213c742ce7e844ce534e383c42c900b688b1061e4b2c08e1840ceacf2",
+    "LICENSE-CLARIFICATION.md": "d88895cabd375d48334fbf767eb4cd676cb3dddea4d0e112cb5b1470d61e5274",
+    "README.md": "cb7d1b613c58ad47220f543f6bd21f1fb604eeac7fa532e73ca24628049e02d2",
+    "customer-infrastructure/bicep/network/README.md": "e2869e0374379591e79a00bd5e25272f9c516e613714980cfaf008eb0c8e8cc4",
+    "customer-infrastructure/bicep/network/compiled/containers/main.json": "63840bed6bcc87ffcc0d17647a940709b275f73e6e047d8cbd172a3edc7676d8",
+    "customer-infrastructure/bicep/network/compiled/functions/main.json": "c3d4a193bb6b0868018223ddee195daad02a03424844bf80e0227defde98d890",
+    "customer-infrastructure/bicep/network/containers/main.bicep": "a3518525bcc47bc3b4d82ec30cc339e9db3a5f1d6278b339e0c94ca5cb86719e",
+    "customer-infrastructure/bicep/network/containers/parameters.example.bicepparam": "608b6cf444e3853565b35f713172635cb15c6740b2bc84b58547ea6733ac9223",
+    "customer-infrastructure/bicep/network/containers/parameters.private-endpoints.example.bicepparam": "31da4718951662ce19a749ac28dcff1f45640be209c3577f12d25fad0205dbff",
+    "customer-infrastructure/bicep/network/containers/parameters.private-ingress.example.bicepparam": "ed2412e932582046f2f092b476558b46371bd5c3dc4ea90108290262ca029704",
+    "customer-infrastructure/bicep/network/functions/main.bicep": "c508009a7cdbf5794ddfc6aef35a6b57560cee1741a2d6d6d9770017d7a60a80",
+    "customer-infrastructure/bicep/network/functions/parameters.central-dns.example.bicepparam": "8441841a8a2b959932b8f699c2dc9a1d00b6136c15fd9963a28222d6d3b3ff6a",
+    "customer-infrastructure/bicep/network/functions/parameters.example.bicepparam": "6ba135961ed79cbe81e1d555a11a335f966860e7d397c3858c721af153b2a224",
+    "customer-infrastructure/bicep/network/functions/parameters.private-endpoints.example.bicepparam": "348eec5229aad23fa98f9be1578e10ff9be9ee4d11e115cb650371a3fcc6e655",
+    "customer-infrastructure/bicep/network/functions/parameters.private-ingress.example.bicepparam": "44be8843ca9de7f8283d64686b915e99810b7c10d9eebb6d904f4f11f2b7deee",
+    "customer-infrastructure/bicep/network/modules/network.bicep": "3f74e089f48b34ecf96f5212af8de94341d479776637db94700b49d8b1e10671",
+    "customer-infrastructure/bicep/network/modules/private-dns-zone.bicep": "d3476c19196f60544c3a0521f8e606b73946268eeed59812ecaf4796588214e3"
+  },
+  "bicepVersion": "Bicep CLI version 0.48.1 (cec7951cf6)",
+  "entrypoints": {
+    "containers/main.bicep": "customer-infrastructure/bicep/network/compiled/containers/main.json",
+    "functions/main.bicep": "customer-infrastructure/bicep/network/compiled/functions/main.json"
+  },
+  "examples": [
+    "functions/parameters.example.bicepparam",
+    "functions/parameters.central-dns.example.bicepparam",
+    "functions/parameters.private-endpoints.example.bicepparam",
+    "functions/parameters.private-ingress.example.bicepparam",
+    "containers/parameters.example.bicepparam",
+    "containers/parameters.private-endpoints.example.bicepparam",
+    "containers/parameters.private-ingress.example.bicepparam"
+  ],
+  "scope": "Local Bicep compilation and example syntax; no Azure deployment",
+  "validationStatus": "passed"
+}

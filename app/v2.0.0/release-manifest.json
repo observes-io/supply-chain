@@ -1,0 +1,244 @@
+{
+  "assets": {
+    "APPLICATION-INSTALL.md": {
+      "role": "application-installation-instructions",
+      "sha256": "d24d558305b5831d67a729a78017bf2a0350721a359715b58b4fb51475bd3bab"
+    },
+    "INSTALL.md": {
+      "role": "installation-instructions",
+      "sha256": "44f7b39f6677c75f48c5419e51f16456d2a1db00e808e3e20af1a6e8b3e612d2"
+    },
+    "observesio-ce-functions-2.0.0.zip": {
+      "edition": "ce",
+      "role": "functions",
+      "sha256": "08ff62162b408c9d5c81c147e9d8c3ee08d135c95f49140be9e7fec4273da8fd"
+    },
+    "observesio-ce-migration-function-2.0.0.zip": {
+      "edition": "ce",
+      "role": "migration-function",
+      "sha256": "8fbda9d4dc550cd507c5a828c07768d546cc4d83d174078e73d2e3eacf0449b5"
+    },
+    "observesio-ce-migrator-2.0.0-linux-amd64.docker.tar.gz": {
+      "edition": "ce",
+      "role": "migrator",
+      "sha256": "df77b64e06deafdaf23928587e4ddc77155ea86a9e8d3b75b39a158aa0b1ba28"
+    },
+    "observesio-ce-web-ui-2.0.0-linux-amd64.docker.tar.gz": {
+      "edition": "ce",
+      "role": "web-ui",
+      "sha256": "f040dab4e96536abcfe2108fc304322c95e869b99b98de41d632f7ecabae90e6"
+    },
+    "observesio-ee-functions-2.0.0.zip": {
+      "edition": "ee",
+      "role": "functions",
+      "sha256": "660f24cf4eea68b9de3a81f664b4ff86b5658912ef8dbe0bf223298342231f23"
+    },
+    "observesio-ee-migration-function-2.0.0.zip": {
+      "edition": "ee",
+      "role": "migration-function",
+      "sha256": "5e7fdcb6fa268cae85a4432962fea1e508823a674289a8a6c1fdf9b448b3dca1"
+    },
+    "observesio-ee-migrator-2.0.0-linux-amd64.docker.tar.gz": {
+      "edition": "ee",
+      "role": "migrator",
+      "sha256": "3caa56d986711fc0142dc2ce01ef9fae27e4c0813e01c4fa78b89a72db8b4b8a"
+    },
+    "observesio-ee-web-ui-2.0.0-linux-amd64.docker.tar.gz": {
+      "edition": "ee",
+      "role": "web-ui",
+      "sha256": "8df05bc208f285daeee44bb2e082f3a86748db9c17e41157acefdb6bcb8a0bc9"
+    },
+    "observesio-iac-azure-infrastructure-bicep-2.0.0.zip": {
+      "buildId": "1642",
+      "cloud": "azure",
+      "component": "infrastructure",
+      "format": "bicep",
+      "role": "iac",
+      "sha256": "0d8a592617e4414ed5674b1b60085217af862b725c5bb166fafd6fb3ec203325",
+      "version": "2.0.0"
+    },
+    "observesio-iac-azure-network-bicep-2.0.0.zip": {
+      "buildId": "1642",
+      "cloud": "azure",
+      "component": "network",
+      "format": "bicep",
+      "role": "iac",
+      "sha256": "7b7607ec8447aab492c51a77ad195465efa50e58a7845405ac1df90c6a50dd99",
+      "version": "2.0.0"
+    },
+    "observesio-licenses-2.0.0.zip": {
+      "role": "licenses-and-notices",
+      "sha256": "f7516af8df885a0cfb005890568000cd18551180be0f2af3ea8b5113c4082739"
+    },
+    "observesio-ui-2.0.0.zip": {
+      "role": "ui",
+      "sha256": "40b655a3833af67072cf3b11db4391ea91e22a37d2221ed492829e9b55da212b"
+    }
+  },
+  "audience": "production",
+  "buildId": "1643",
+  "candidateSha256": "34c329a0e8f3105209cd7bc355142e7d73aa7583b453ae87472facddc5d51af0",
+  "components": {
+    "application": {
+      "buildId": "1643",
+      "candidateSha256": "86288fd8eb66cb4fff2cc05946c01348d4bfa265ffe562d8cfd966379fec5ef9",
+      "gitTag": "v2.0.0",
+      "kind": "application",
+      "sources": {
+        "kickdee-api": "38530f72da9ab686e58e7f209ed26b8f9ba8704f",
+        "kickdee-licence-server": "2a9903d53ce73b1312189e3896eb67612c653a27",
+        "kickdee-reactjs": "083f466964681021b22940b2b1f7ee48d01071fa",
+        "observesio-enterprise": "a922e15ac08e554376fb3a9aa723227f3af95027"
+      },
+      "version": "2.0.0"
+    },
+    "infrastructure": {
+      "asset": "observesio-iac-azure-infrastructure-bicep-2.0.0.zip",
+      "buildId": "1642",
+      "candidateSha256": "7216af6f7784c4a6ba379dd2f34ae702de3e2e675a6ef52823dc2d13c4b49043",
+      "compatibility": {
+        "editions": [
+          "ce",
+          "ee"
+        ],
+        "existingCustomerNetworksSupported": true,
+        "hostingModels": [
+          "functions",
+          "containers"
+        ],
+        "networkOutputSchemaVersion": 1
+      },
+      "gitTag": "iac-azure-infrastructure-bicep-v2.0.0",
+      "kind": "infrastructure",
+      "sha256": "0d8a592617e4414ed5674b1b60085217af862b725c5bb166fafd6fb3ec203325",
+      "sources": {
+        "kickdee-api": "38530f72da9ab686e58e7f209ed26b8f9ba8704f"
+      },
+      "version": "2.0.0"
+    },
+    "network": {
+      "asset": "observesio-iac-azure-network-bicep-2.0.0.zip",
+      "buildId": "1642",
+      "candidateSha256": "f5bc6061f96eff314963332810ca1e163fa83f6da902183224320d350c449b48",
+      "compatibility": {
+        "editions": [
+          "ce",
+          "ee"
+        ],
+        "existingCustomerNetworksSupported": true,
+        "hostingModels": [
+          "functions",
+          "containers"
+        ],
+        "networkOutputSchemaVersion": 1
+      },
+      "gitTag": "iac-azure-network-bicep-v2.0.0",
+      "kind": "infrastructure",
+      "sha256": "7b7607ec8447aab492c51a77ad195465efa50e58a7845405ac1df90c6a50dd99",
+      "sources": {
+        "kickdee-api": "38530f72da9ab686e58e7f209ed26b8f9ba8704f"
+      },
+      "version": "2.0.0"
+    }
+  },
+  "gitTag": "v2.0.0",
+  "images": [
+    {
+      "asset": "observesio-ce-web-ui-2.0.0-linux-amd64.docker.tar.gz",
+      "edition": "ce",
+      "imageId": "sha256:4824f6c664b19d4da0db4188254c974e2a0e8dd518440d2c988dae5d12dac1be",
+      "labels": {
+        "io.observesio.audience": "production",
+        "io.observesio.build-id": "1643",
+        "io.observesio.edition": "ce",
+        "io.observesio.git-tag": "v2.0.0",
+        "io.observesio.license-trust": "prod",
+        "org.opencontainers.image.revision": "38530f72da9ab686e58e7f209ed26b8f9ba8704f",
+        "org.opencontainers.image.vendor": "Observes io LTD",
+        "org.opencontainers.image.version": "2.0.0"
+      },
+      "localImage": "observesio-ce:candidate-1643",
+      "platform": "linux/amd64",
+      "registryDigest": "ghcr.io/observes-io/observes-ce@sha256:4824f6c664b19d4da0db4188254c974e2a0e8dd518440d2c988dae5d12dac1be",
+      "registryTag": "ghcr.io/observes-io/observes-ce:2.0.0-build1643",
+      "role": "web-ui"
+    },
+    {
+      "asset": "observesio-ce-migrator-2.0.0-linux-amd64.docker.tar.gz",
+      "edition": "ce",
+      "imageId": "sha256:d883d13c04aab5e74202692ae73dbf6fdd165921f0ffa0cc6c012c4e4b66c942",
+      "labels": {
+        "io.observesio.audience": "production",
+        "io.observesio.build-id": "1643",
+        "io.observesio.edition": "ce",
+        "io.observesio.git-tag": "v2.0.0",
+        "io.observesio.license-trust": "prod",
+        "org.opencontainers.image.revision": "38530f72da9ab686e58e7f209ed26b8f9ba8704f",
+        "org.opencontainers.image.vendor": "Observes io LTD",
+        "org.opencontainers.image.version": "2.0.0"
+      },
+      "localImage": "observesio-ce-migrator:candidate-1643",
+      "platform": "linux/amd64",
+      "registryDigest": "ghcr.io/observes-io/observes-ce-migrator@sha256:d883d13c04aab5e74202692ae73dbf6fdd165921f0ffa0cc6c012c4e4b66c942",
+      "registryTag": "ghcr.io/observes-io/observes-ce-migrator:2.0.0-build1643",
+      "role": "migrator"
+    },
+    {
+      "asset": "observesio-ee-web-ui-2.0.0-linux-amd64.docker.tar.gz",
+      "edition": "ee",
+      "imageId": "sha256:c1e9a9f38c56dc952addb23b210d742d334a15b667f01b12960f3e7724fc05f0",
+      "labels": {
+        "io.observesio.audience": "production",
+        "io.observesio.build-id": "1643",
+        "io.observesio.edition": "ee",
+        "io.observesio.git-tag": "v2.0.0",
+        "io.observesio.license-trust": "prod",
+        "org.opencontainers.image.revision": "a922e15ac08e554376fb3a9aa723227f3af95027",
+        "org.opencontainers.image.vendor": "Observes io LTD",
+        "org.opencontainers.image.version": "2.0.0"
+      },
+      "localImage": "observesio-ee:candidate-1643",
+      "platform": "linux/amd64",
+      "registryDigest": "ghcr.io/observes-io/observes-ee@sha256:c1e9a9f38c56dc952addb23b210d742d334a15b667f01b12960f3e7724fc05f0",
+      "registryTag": "ghcr.io/observes-io/observes-ee:2.0.0-build1643",
+      "role": "web-ui"
+    },
+    {
+      "asset": "observesio-ee-migrator-2.0.0-linux-amd64.docker.tar.gz",
+      "edition": "ee",
+      "imageId": "sha256:5d96a96ff94803e85a98a0291e569aa2ff5c492f1078d7e02efa260ad6fb920d",
+      "labels": {
+        "io.observesio.audience": "production",
+        "io.observesio.build-id": "1643",
+        "io.observesio.edition": "ee",
+        "io.observesio.git-tag": "v2.0.0",
+        "io.observesio.license-trust": "prod",
+        "org.opencontainers.image.revision": "a922e15ac08e554376fb3a9aa723227f3af95027",
+        "org.opencontainers.image.vendor": "Observes io LTD",
+        "org.opencontainers.image.version": "2.0.0"
+      },
+      "localImage": "observesio-ee-migrator:candidate-1643",
+      "platform": "linux/amd64",
+      "registryDigest": "ghcr.io/observes-io/observes-ee-migrator@sha256:5d96a96ff94803e85a98a0291e569aa2ff5c492f1078d7e02efa260ad6fb920d",
+      "registryTag": "ghcr.io/observes-io/observes-ee-migrator:2.0.0-build1643",
+      "role": "migrator"
+    }
+  ],
+  "kind": "installation",
+  "licenseSigningKeysEnvironment": "prod",
+  "publisher": "Observes io LTD",
+  "schemaVersion": 1,
+  "signing": {
+    "cosignVersion": "3.1.4",
+    "keyUri": "azurekms://kv-obs-pub.vault.azure.net/cosign-release-signing/6c6e0a07c84c48bb8cec4c1d1bb9cad1",
+    "publicKeySha256": "00b399c74765bb190d35e9501ea60bef7e323feae1567e1166d64583bb5d9144",
+    "transparencyLog": true
+  },
+  "sources": {
+    "kickdee-api": "38530f72da9ab686e58e7f209ed26b8f9ba8704f",
+    "kickdee-licence-server": "2a9903d53ce73b1312189e3896eb67612c653a27",
+    "kickdee-reactjs": "083f466964681021b22940b2b1f7ee48d01071fa",
+    "observesio-enterprise": "a922e15ac08e554376fb3a9aa723227f3af95027"
+  },
+  "version": "2.0.0"
+}

@@ -1,0 +1,15 @@
+d24d558305b5831d67a729a78017bf2a0350721a359715b58b4fb51475bd3bab  APPLICATION-INSTALL.md
+44f7b39f6677c75f48c5419e51f16456d2a1db00e808e3e20af1a6e8b3e612d2  INSTALL.md
+08ff62162b408c9d5c81c147e9d8c3ee08d135c95f49140be9e7fec4273da8fd  observesio-ce-functions-2.0.0.zip
+8fbda9d4dc550cd507c5a828c07768d546cc4d83d174078e73d2e3eacf0449b5  observesio-ce-migration-function-2.0.0.zip
+df77b64e06deafdaf23928587e4ddc77155ea86a9e8d3b75b39a158aa0b1ba28  observesio-ce-migrator-2.0.0-linux-amd64.docker.tar.gz
+f040dab4e96536abcfe2108fc304322c95e869b99b98de41d632f7ecabae90e6  observesio-ce-web-ui-2.0.0-linux-amd64.docker.tar.gz
+660f24cf4eea68b9de3a81f664b4ff86b5658912ef8dbe0bf223298342231f23  observesio-ee-functions-2.0.0.zip
+5e7fdcb6fa268cae85a4432962fea1e508823a674289a8a6c1fdf9b448b3dca1  observesio-ee-migration-function-2.0.0.zip
+3caa56d986711fc0142dc2ce01ef9fae27e4c0813e01c4fa78b89a72db8b4b8a  observesio-ee-migrator-2.0.0-linux-amd64.docker.tar.gz
+8df05bc208f285daeee44bb2e082f3a86748db9c17e41157acefdb6bcb8a0bc9  observesio-ee-web-ui-2.0.0-linux-amd64.docker.tar.gz
+0d8a592617e4414ed5674b1b60085217af862b725c5bb166fafd6fb3ec203325  observesio-iac-azure-infrastructure-bicep-2.0.0.zip
+7b7607ec8447aab492c51a77ad195465efa50e58a7845405ac1df90c6a50dd99  observesio-iac-azure-network-bicep-2.0.0.zip
+f7516af8df885a0cfb005890568000cd18551180be0f2af3ea8b5113c4082739  observesio-licenses-2.0.0.zip
+40b655a3833af67072cf3b11db4391ea91e22a37d2221ed492829e9b55da212b  observesio-ui-2.0.0.zip
+2856b0308cfc5e574e61cf1badefca170dffd141368406cd6d2e66ab3a040a81  release-manifest.json

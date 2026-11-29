@@ -1,0 +1,12 @@
+{
+  "candidateSha256": "34c329a0e8f3105209cd7bc355142e7d73aa7583b453ae87472facddc5d51af0",
+  "evidenceRepository": "observes-io/supply-chain",
+  "publishImages": true,
+  "releaseRepository": "observes-io/app-releases",
+  "signing": {
+    "cosignVersion": "3.1.4",
+    "keyUri": "azurekms://kv-obs-pub.vault.azure.net/cosign-release-signing/6c6e0a07c84c48bb8cec4c1d1bb9cad1",
+    "publicKeySha256": "00b399c74765bb190d35e9501ea60bef7e323feae1567e1166d64583bb5d9144"
+  },
+  "transparencyLog": true
+}

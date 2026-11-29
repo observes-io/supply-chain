@@ -1,0 +1,45 @@
+{
+  "assets": {
+    "INSTALL.md": {
+      "role": "installation-instructions"
+    },
+    "observesio-iac-azure-network-bicep-2.0.0.zip": {
+      "cloud": "azure",
+      "component": "network",
+      "format": "bicep",
+      "role": "iac"
+    }
+  },
+  "audience": "production",
+  "buildId": "1642",
+  "cloud": "azure",
+  "compatibility": {
+    "editions": [
+      "ce",
+      "ee"
+    ],
+    "existingCustomerNetworksSupported": true,
+    "hostingModels": [
+      "functions",
+      "containers"
+    ],
+    "networkOutputSchemaVersion": 1
+  },
+  "component": "network",
+  "files": {
+    "assets/INSTALL.md": "cb7d1b613c58ad47220f543f6bd21f1fb604eeac7fa532e73ca24628049e02d2",
+    "assets/observesio-iac-azure-network-bicep-2.0.0.zip": "7b7607ec8447aab492c51a77ad195465efa50e58a7845405ac1df90c6a50dd99",
+    "evidence/template-validation.json": "bdcdb800b3d01519129eb366ac45bac87d2739e807552b1d0c042d8db3f67520"
+  },
+  "format": "bicep",
+  "gitTag": "iac-azure-network-bicep-v2.0.0",
+  "images": [],
+  "inventoryComplete": true,
+  "kind": "infrastructure",
+  "publisher": "Observes io LTD",
+  "schemaVersion": 2,
+  "sources": {
+    "kickdee-api": "38530f72da9ab686e58e7f209ed26b8f9ba8704f"
+  },
+  "version": "2.0.0"
+}
