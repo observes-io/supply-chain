@@ -1,0 +1,29 @@
+{
+  "assets": {
+    "RELEASE_NOTES.md": "018b5e0685ab7296c00217bbf93dec26169b79c787d1929088319c01f0c1b7d5",
+    "observes-linux-x64.THIRD_PARTY_LICENSES.txt": "5ba9774885b614860ce548be3041213326d3d351f9cfecd465dfde12bd700d06",
+    "observes-linux-x64.sbom.cdx.json": "6562ca306c1f4c615e39175e34f1ad44f032f790545de30037d7b3b50de6c940",
+    "observes-linux-x64.sbom.spdx.json": "a9c37b2085719840efdded24f08a9ff8967d71cdabfe725e3220a1c63410b671",
+    "observes-linux-x64.tar.gz": "345f0577107f392be719d64a198503466917859047c629fc71366b4cb1d74be5",
+    "observes-windows-x64.THIRD_PARTY_LICENSES.txt": "d51b13fc09bea5d5a85b1b49e22b3015053f8fd9bb5e36e4eef609a233fae2a4",
+    "observes-windows-x64.sbom.cdx.json": "03c5d41bf46fb5f239e381783b704f3ad06ef791bb0878fc2e18d38e7f45e7a4",
+    "observes-windows-x64.sbom.spdx.json": "a0612f768f13adf7cf57efc7fd1544ae418df6b023cc93172bcb97853944392e",
+    "observes-windows-x64.zip": "ad19575a72d7904a72ce2780b5ce10f3d2b6d3221c1ce12fb7589022b0fb29db"
+  },
+  "buildId": "1670",
+  "privateCandidateTag": "v2.0.1-rc.1670",
+  "schemaVersion": 1,
+  "signing": {
+    "cosignVersion": "3.1.4",
+    "keyUri": "azurekms://kv-obs-pub.vault.azure.net/cosign-release-signing/6c6e0a07c84c48bb8cec4c1d1bb9cad1",
+    "publicKeySha256": "00b399c74765bb190d35e9501ea60bef7e323feae1567e1166d64583bb5d9144",
+    "transparencyLog": true
+  },
+  "sources": {
+    "laughing-lamp": "2fdda06d4aa8c17c53a421680f8f085b3c5f80c5",
+    "pipelineir": "e2663edb226399a9547b28ca8ea7cf819e0dc373",
+    "scanner": "a4cb67eccff58de926c83285c6deb02e32e77fae"
+  },
+  "tag": "v2.0.1",
+  "version": "2.0.1"
+}
